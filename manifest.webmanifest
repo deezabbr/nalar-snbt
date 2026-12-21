@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "Nalar — Latihan UTBK-SNBT",
+  "short_name": "Nalar",
+  "description": "Aplikasi latihan soal UTBK-SNBT dengan bank soal, pembahasan, kalkulator, coretan, dan progres belajar.",
+  "lang": "id-ID",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f4f9",
+  "theme_color": "#2f5bd8",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icons/nalar-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/nalar-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/nalar-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
